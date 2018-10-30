@@ -3,3 +3,9 @@
 <p><b>Curso:</b> 2018-2019</p>
 <img src="Captura.PNG" />
 <h3>Contenidos de la Wiki del<br>buscaminas:</h3>
+<ul>
+<li><p><a href = "" a>Manual de usuario.</p></li>
+<li><p><a href = "" a>Manual de instalación.</p></li>
+<li><p><a href = "" a>Mejoras propuestas.</p></li>
+<li><p><a href = "" a>Página web del autor</p></li>
+</ul>
