@@ -1,2 +1,2 @@
-**# Buscaminas de Jonathan Franco Clemente**
+**Buscaminas de Jonathan Franco Clemente**
 
