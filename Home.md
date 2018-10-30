@@ -1,7 +1,7 @@
 <h3>Buscaminas de Jonathan <br>Franco Clemente</h3>
 <p><b>Fecha:</b> 29/Octubre/2018</p>
 <p><b>Curso:</b> 2018-2019</p>
-<img src="Captura.PNG" />
+<img src="https://raw.githubusercontent.com/jfrancoc02/PracticaBuscaminas-BASE18-19/master/Captura.png" />
 <h3>Contenidos de la Wiki del<br>buscaminas:</h3>
 <ul>
 <li><p><a href = "https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario" a>Manual de usuario.</p></li>
