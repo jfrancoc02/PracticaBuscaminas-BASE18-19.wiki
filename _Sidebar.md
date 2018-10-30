@@ -2,6 +2,6 @@
 <ul>
 <li><p><a href = "https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario" a>Manual de usuario.</p></li>
 <li><p><a href = "https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Instalacion" a>Manual de instalación.</p></li>
-<li><p><a href = "" a>Mejoras propuestas.</p></li>
+<li><p><a href = "https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/wiki/Mejoras-propuestas" a>Mejoras propuestas.</p></li>
 <li><p><a href = "" a>Página web del autor</p></li>
 </ul>
