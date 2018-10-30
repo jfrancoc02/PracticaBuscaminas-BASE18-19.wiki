@@ -4,7 +4,7 @@
 <img src="Captura.PNG" />
 <h3>Contenidos de la Wiki del<br>buscaminas:</h3>
 <ul>
-<li><p><a href = "" a>Manual de usuario.</p></li>
+<li><p><a href = "https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Usuario" a>Manual de usuario.</p></li>
 <li><p><a href = "" a>Manual de instalación.</p></li>
 <li><p><a href = "" a>Mejoras propuestas.</p></li>
 <li><p><a href = "" a>Página web del autor</p></li>
