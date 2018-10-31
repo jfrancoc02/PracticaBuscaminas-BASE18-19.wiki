@@ -7,6 +7,9 @@
 </ol>
 <p>Hasta ahora tenemos un fichero ejecutable .jar(con esto sería suficiente y nos valdría para ejecutar nuestro buscaminas), ahora comento los pasos que he seguido para crear el .exe: </p>
 <ol>
-<li></li>
+<li>Para ello vamos a descargar launch4j.</li>
+<li>Debemos de indicarle la ruta de nuestro .jar y si quieremos añadirle algún icono.</li>
+<li>También debemos de indicarle la ruta de nuestro jdk e indicarle la versión.</li>
+<li>Por último hacemos click en el disquete para generar nuestro xml y por último click en el engranaje para crear el .exe y ya tendríamos creado nuestro .exe .</li>
 </ol>
-<a href="https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/blob/master/ExeBuscaminas.rar?raw=true">Link de descarga</a>
+<p>Link de descarga: </p><a href="https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/blob/master/ExeBuscaminas.rar?raw=true">Buscaminas</a>
