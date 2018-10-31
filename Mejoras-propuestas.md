@@ -1,3 +1,4 @@
 <p>Como no he realizado ninguna ampliación muy sofisticada respecto al buscaminas base original, comentaré el método "calculoMinasAdjuntas":</p>
 <p>Básicamente lo que hace este método es recorrer la casilla siguiente y la casilla anterior a la posición del tablero que nos encontramos actualmente, esto lo hacemos mediante dos for, uno que recorre el eje x y otro recorre el eje y.</p>
 <p>Además dentro de los for tenemos dos condiciones (dos if), uno para controlar las esquinas, y otro para calcular todo el alrededor de la casilla y en caso de que tenga una mina a su alrededor (recordar que estaríamos hablando en este caso de un tablero 3x3) sumamos +1 al contador para controlar el número de minas que tiene alrededor esa casilla.</p>
+<img src="https://raw.githubusercontent.com/jfrancoc02/PracticaBuscaminas-BASE18-19/master/CalcularMinasAdjuntas.PNG">
