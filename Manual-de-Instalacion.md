@@ -13,6 +13,7 @@
 <img src ="https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/blob/master/launch4j.PNG?raw=true">
 <br>
 <li>También debemos de indicarle la ruta de nuestro jdk e indicarle la versión.</li>
+<img src=""
 <li>Por último hacemos click en el disquete para generar nuestro xml y por último click en el engranaje para crear el .exe y ya tendríamos creado nuestro .exe .</li>
 </ol>
 <p>Link de descarga: </p><a href="https://github.com/jfrancoc02/PracticaBuscaminas-BASE18-19/blob/master/ExeBuscaminas.rar?raw=true">Buscaminas</a>
